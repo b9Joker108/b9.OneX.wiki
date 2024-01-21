@@ -1,1 +1,13 @@
-Welcome to the OneX Wiki!
+OneX is a hacking tool installer and package manager for hackers. It is a library of all hacking tools for Termux and other Linux distributions. OneX can install many third party tools. 
+
+According to its GitHub repository, OneX sources the packages it installs from various repositories, such as:
+
+- GitHub: OneX uses GitHub as the main source of the packages it installs. It clones the GitHub repositories of the tools it supports and installs them using the installation scripts provided by the original authors. For example, OneX installs Metasploit by cloning its GitHub repository and running its installation script.
+- APT: OneX uses APT (Advanced Package Tool) as another source of the packages it installs. It updates the APT sources list and installs the packages using the `apt install` command. For example, OneX installs Nmap by executing `apt install nmap`.
+- PIP: OneX uses PIP (Python Package Installer) as another source of the packages it installs. It updates the PIP sources list and installs the packages using the `pip install` command. For example, OneX installs Scapy by executing `pip install scapy`.
+- Other sources: OneX also uses other sources of the packages it installs, such as wget, curl, gem, etc. It downloads the packages from the URLs provided by the original authors and installs them using the appropriate commands. For example, OneX installs SQLmap by downloading it from its website and running its setup script. 
+
+(2) GitHub - jackind424/onex: onex is a hacking tool installer and package .... https://github.com/jackind424/onex.
+(3) GitHub - MasterScott/onex: onex is a hacking tool installer and package .... https://github.com/MasterScott/onex.
+(4) onex · GitHub Topics · GitHub. https://github.com/topics/onex.
+(5) undefined. https://github.com/Rajkumrdusad/onex.git.
